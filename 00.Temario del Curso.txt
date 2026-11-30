@@ -1,0 +1,130 @@
+
+*************************************************************************
+📌  Curso completo de JavaScript de cero a un proyecto final 📌
+*************************************************************************
+*********************************
+✅ Sintaxis 📌
+*********************************
+
+✅ 01 - Comentarios                 
+✅ 02 - Tipos de datos              
+✅ 03 - Tipos de dato objeto        
+✅ 04 - Declaración y Asignación
+✅ 05 - Asignación por referencia
+✅ 06 - Constantes
+✅ 07 - document.getElementById 
+✅ 08 - Onfocus
+✅ 09 - Onblur    
+✅ 10 - Onpen 
+✅ 11 - Windows.Location     
+✅ 12 - Windows.Open
+✅ 13 - addEventListener
+
+*********************************
+✅ Operadores 🌐
+*********************************
+
+✅ 14 - Operadores aritméticos
+✅ 15 - Operadores de asignación
+✅ 16 - Operadores de concatenación
+✅ 17 - Operadores de comparación I
+✅ 18 - Operadores de comparación II
+✅ 19 - Operadores Lógicos
+✅ 20 - Operadores unarios y ternarios
+✅ 21 - Type coercion
+
+*********************************
+✅ Condicionales y ciclos  📮
+*********************************
+
+✅ 22 - Las condicionales
+✅ 23 - If Else
+✅ 24 - If Else If
+✅ 25 - Switch
+✅ 26 - Ciclo for
+✅ 27 - Ciclo While
+✅ 28 - Ciclo do While
+
+*********************************
+✅ Funciones 📘
+*********************************
+
+✅ 29 - Sintaxis básica
+✅ 30 - Parametro
+✅ 31 - Valores de retorno
+✅ 32 - Funciones de primera clase
+✅ 33 - Funciones anónimas
+✅ 34 - Funciones como constantes
+✅ 35 - Scope
+✅ 36 - Funciones flecha
+
+*********************************
+✅ Colecciones de datos 📗
+*********************************
+
+✅ 37 - Métodos de Array
+✅ 38 - Métodos que no modifican el array
+✅ 39 - ForEach
+✅ 40 - ForEach vs Map
+✅ 41 - Filter
+✅ 42 - Find includes some every
+✅ 43 - Manipulando strings
+✅ 44 - Valores y atributos de los objetos
+✅ 45 - Math y date
+
+*********************************
+✅  Tareas Incorporados  🧩
+*********************************
+
+ ✅ 46 - Reduce 
+ ✅ 47 - Módulos 
+ ✅ 48 - Callbacks 
+ ✅ 49 - Promises 
+ ✅ 50 - Async_await
+ ✅ 51 - Fetch
+ ✅ 52 - Try_catch
+ ✅ 53 - JSON
+ ✅ 54 - LocalStorage
+ ✅ 55 - Closures
+ ✅ 56 - Hoisting
+ ✅ 57 - Event Loop y Microtasks
+ ✅ 58 - import.js
+ ✅ 59 - export.js
+ ✅ 60 - includes.js
+ ✅ 61 - this.js
+ ✅ 62 - try_catch.js
+ ✅ 63 - JSON.js
+ ✅ 64 - Closures.js
+ ✅ 65 - Hoisting.js
+ ✅ 66 - Event Loop.js
+ ✅ 67 - Microtasks.js
+ ✅ 68 - Prototype.js
+
+
+******************************************************************************
+ Proyecto final: Sistema de atención al cliente para un restaurante 📚
+******************************************************************************
+
+******************************************************************************
+Descripcion del Proyecto
+Sistema de atención al cliente para un restaurante
+Arquitectura y estructura de archivos
+Organización en múltiples archivos JavaScript con módulos
+(productos.js, pedido.js, caja.js, app.js / index.js)
+Ejecución en consola con carga/guardado de datos en formato JSON (cuando aplique)
+
+*******************************************************************************
+
+* - Requerimientos
+* - Ejecución en consola
+* - Listado de productos
+* - Mostrar productos
+* - Multiples archivos JavaScript
+* - Pedir producto
+* - Ver pedido
+* - Calcular costo
+* - Finalizar pedido
+* - Cobrar pedido
+
+************************************************************************************
+

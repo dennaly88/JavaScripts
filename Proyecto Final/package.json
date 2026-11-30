@@ -1,0 +1,8 @@
+{
+  "name": "restaurante-atencion-cliente",
+  "version": "1.0.0",
+  "description": "Proyecto final del curso de JavaScript",
+  "type": "module",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" }
+}

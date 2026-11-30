@@ -1,0 +1,10 @@
+[
+  { "codigo": "P01", "nombre": "Pizza Margarita", "categoria": "Platos", "precio": 12.5, "stock": 10 },
+  { "codigo": "P02", "nombre": "Pasta Carbonara", "categoria": "Platos", "precio": 11, "stock": 8 },
+  { "codigo": "P03", "nombre": "Hamburguesa", "categoria": "Platos", "precio": 9.5, "stock": 15 },
+  { "codigo": "B01", "nombre": "Refresco", "categoria": "Bebidas", "precio": 2.5, "stock": 30 },
+  { "codigo": "B02", "nombre": "Jugo natural", "categoria": "Bebidas", "precio": 3.5, "stock": 12 },
+  { "codigo": "B03", "nombre": "Cerveza", "categoria": "Bebidas", "precio": 4, "stock": 0 },
+  { "codigo": "D01", "nombre": "Tiramisú", "categoria": "Postres", "precio": 5, "stock": 6 },
+  { "codigo": "D02", "nombre": "Helado", "categoria": "Postres", "precio": 3, "stock": 20 }
+]
